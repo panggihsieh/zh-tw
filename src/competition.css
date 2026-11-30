@@ -322,3 +322,9 @@
  .competition-article-generator { padding-left:16px; padding-right:16px; }
  .competition-article-generator > summary { padding:18px 0; gap:10px; font-size:1em; }
 }
+
+/* Emphasize the live lobby count without changing the QR code. */
+.competition-joined-count{display:flex;justify-content:center;align-items:center;gap:10px;flex-wrap:wrap;margin-top:8px}
+.competition-joined-count>strong{font-size:80px;line-height:1.1;font-weight:900;font-variant-numeric:tabular-nums;color:#dc2626;animation:competition-count-pulse 1.5s ease-in-out infinite}
+@keyframes competition-count-pulse{0%,100%{opacity:1}50%{opacity:.4}}
+@media(prefers-reduced-motion:reduce){.competition-joined-count>strong{animation:none}}

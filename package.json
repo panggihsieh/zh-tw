@@ -1,6 +1,6 @@
 {
   "name": "hanzi-animation-notebook",
-  "version": "2.0.58",
+  "version": "2.0.59",
   "description": "生字動畫收藏本：本機繁體中文學習工具",
   "scripts": {
     "test:sentence-api": "node --test server/sentence-api.check.mjs server/sentence-item-feedback.check.mjs server/sentence-item-feedback-integration.check.mjs",
